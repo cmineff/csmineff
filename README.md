@@ -101,7 +101,7 @@ const cmineff = {
 
 <div align="center">
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=cmineff.cmineff&left_color=6C63FF&right_color=333333)
+![Visitors](https://komarev.com/ghpvc/?username=cmineff&color=6C63FF&style=for-the-badge&label=VISITANTES)
 
 *"A tecnologia é melhor quando aproxima as pessoas."* 💡
 
