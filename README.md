@@ -53,14 +53,15 @@ const cmineff = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=cmineff&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cmineff&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=cmineff&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true&cache_seconds=1800"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cmineff&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 
 </div>
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=cmineff&theme=tokyonight&hide_border=true&locale=pt_BR)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cmineff&theme=tokyonight" width="100%"/>
 
 </div>
 
@@ -79,8 +80,10 @@ const cmineff = {
 
 <div align="center">
 
-[![canvas-lti-cpf](https://github-readme-stats.vercel.app/api/pin/?username=cmineff&repo=canvas-lti-cpf&theme=tokyonight&hide_border=true)](https://github.com/cmineff/canvas-lti-cpf)
-[![biblioteca](https://github-readme-stats.vercel.app/api/pin/?username=cmineff&repo=biblioteca&theme=tokyonight&hide_border=true)](https://github.com/cmineff/biblioteca)
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| 🎓 [canvas-lti-cpf](https://github.com/cmineff/canvas-lti-cpf) | Consulta de atividades no Canvas LMS via CPF | Node.js · LTI · JavaScript |
+| 📚 [biblioteca](https://github.com/cmineff/biblioteca) | Sistema de biblioteca institucional | HTML · CSS · JS |
 
 </div>
 
